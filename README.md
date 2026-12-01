@@ -1,6 +1,7 @@
 # Biệt Đội Tí Hon
 
 Game bắn súng đội hình nhỏ chạy trên trình duyệt, lấy cảm hứng từ Tiny Troopers. Viết bằng TypeScript, Three.js và Vite.
+![alt text](image.png)
 
 ## Chạy game
 
